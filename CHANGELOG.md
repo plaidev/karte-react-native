@@ -393,3 +393,5 @@
 **🔨CHANGED**
 
 * インターフェースを全面的に見直しました。
+
+- chore: add changelog entry for workflow probe (i16024)
